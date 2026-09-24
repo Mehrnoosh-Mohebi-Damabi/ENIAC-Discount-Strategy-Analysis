@@ -202,7 +202,7 @@ eniac-discount-strategy/
 
 ## Team
 
-This project was completed collaboratively by **Navid**, **Georgie**, and **Mehrnoosh**. The team worked across data exploration, cleaning, validation, analysis, visualization, interpretation, and recommendations. Each member independently produced analysis outputs before the team compared results and selected the final approach through discussion.
+This project was completed collaboratively by **Navid Modir Khazeni**, **Georgie Vinnichenko**, and **Mehrnoosh Mohebi Damabi**. The team worked across data exploration, cleaning, validation, analysis, visualization, interpretation, and recommendations. Each member independently produced analysis outputs before the team compared results and selected the final approach through discussion.
 
 ## License
 
@@ -210,6 +210,6 @@ This project is intended for educational purposes.
 
 ## Authors
 
-ENIAC Data Analytics Team: Navid, Georgie, Mehrnoosh
+ENIAC Data Analytics Team: Navid Modir Khazeni (https://github.com/Navid-Modir-Khazeni), Georgie Vinnichenko (https://github.com/georgijvinnichenko97), Mehrnoosh Mohebi Damabi
 
 _Last updated: September 2026._
