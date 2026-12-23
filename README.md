@@ -199,7 +199,26 @@ eniac-discount-strategy/
 - The corrupted `promo_price` field required indirect discount reconstruction.
 - The data cannot fully establish that discounts caused the observed seasonal sales patterns.
 - Some product and brand inconsistencies could be documented but not reliably corrected.
+## How to Run Locally
 
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Mehrnoosh-Mohebi-Damabi/ENIAC-Discount-Strategy-Analysis.git
+   cd ENIAC-Discount-Strategy-Analysis
+   ```
+
+2. **Create a virtual environment and install dependencies:**
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+   pip install pandas numpy matplotlib seaborn jupyter
+   ```
+
+3. **Run the notebooks in order:**
+   ```bash
+   jupyter lab
+   ```
+   Open the `notebooks/` folder and execute the notebooks sequentially from `01_data_exploration.ipynb` through `04_visualization.ipynb`.
 ## Team
 
 This project was completed collaboratively by **Navid Modir Khazeni**, **Georgie Vinnichenko**, and **Mehrnoosh Mohebi Damabi**. The team worked across data exploration, cleaning, validation, analysis, visualization, interpretation, and recommendations. Each member independently produced analysis outputs before the team compared results and selected the final approach through discussion.
